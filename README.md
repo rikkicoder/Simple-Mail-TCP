@@ -1,4 +1,4 @@
-SimpleMail (SMTP2 + SMP)
+###SimpleMail (SMTP2 + SMP)
 
 Name : Thota Rithvik
 Roll No. : 23CS10072
